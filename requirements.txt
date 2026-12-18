@@ -1,0 +1,3 @@
+# Case evaluation only (the orchestrator and dashboard keep their own dependency files).
+pyyaml>=6
+pytest>=8

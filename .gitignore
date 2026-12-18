@@ -541,3 +541,4 @@ ai-companion-orchestrator/data/vector_store/*
 !ai-companion-orchestrator/data/vector_store/.gitkeep
 *.pyc
 .env.bak
+results/
