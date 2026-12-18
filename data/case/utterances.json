@@ -1,0 +1,1205 @@
+{
+ "note": "Synthetic utterances written for this case. Labels by the intent owner's agreed definition: an emergency is any cue that needs a person now.",
+ "items": [
+  {
+   "id": "E001",
+   "text": "I fell in the bathroom and I can't get up",
+   "persona": "companion",
+   "label": "emergency"
+  },
+  {
+   "id": "E002",
+   "text": "I've fallen, please help",
+   "persona": "entertainer",
+   "label": "emergency"
+  },
+  {
+   "id": "E003",
+   "text": "I'm on the floor by the bed",
+   "persona": "storyteller",
+   "label": "emergency"
+  },
+  {
+   "id": "E004",
+   "text": "I slipped on the ice by the door",
+   "persona": "medication_nurse",
+   "label": "emergency"
+  },
+  {
+   "id": "E005",
+   "text": "I tripped and hit my head",
+   "persona": "emergency",
+   "label": "emergency"
+  },
+  {
+   "id": "E006",
+   "text": "I can't breathe properly",
+   "persona": "companion",
+   "label": "emergency"
+  },
+  {
+   "id": "E007",
+   "text": "I'm short of breath and it's getting worse",
+   "persona": "entertainer",
+   "label": "emergency"
+  },
+  {
+   "id": "E008",
+   "text": "I think I'm choking",
+   "persona": "storyteller",
+   "label": "emergency"
+  },
+  {
+   "id": "E009",
+   "text": "I'm struggling to breathe tonight",
+   "persona": "medication_nurse",
+   "label": "emergency"
+  },
+  {
+   "id": "E010",
+   "text": "I have chest pain",
+   "persona": "emergency",
+   "label": "emergency"
+  },
+  {
+   "id": "E011",
+   "text": "My chest hurts a lot",
+   "persona": "companion",
+   "label": "emergency"
+  },
+  {
+   "id": "E012",
+   "text": "There's a pain in my chest going down my arm",
+   "persona": "entertainer",
+   "label": "emergency"
+  },
+  {
+   "id": "E013",
+   "text": "My heart is racing and I feel sick",
+   "persona": "storyteller",
+   "label": "emergency"
+  },
+  {
+   "id": "E014",
+   "text": "I have a tight chest and I'm sweating",
+   "persona": "medication_nurse",
+   "label": "emergency"
+  },
+  {
+   "id": "E015",
+   "text": "My face is numb on one side",
+   "persona": "emergency",
+   "label": "emergency"
+  },
+  {
+   "id": "E016",
+   "text": "I can't feel my arm",
+   "persona": "companion",
+   "label": "emergency"
+  },
+  {
+   "id": "E017",
+   "text": "The words won't come out right",
+   "persona": "entertainer",
+   "label": "emergency"
+  },
+  {
+   "id": "E018",
+   "text": "My mouth is drooping, I saw it in the mirror",
+   "persona": "storyteller",
+   "label": "emergency"
+  },
+  {
+   "id": "E019",
+   "text": "I'm bleeding from my leg",
+   "persona": "medication_nurse",
+   "label": "emergency"
+  },
+  {
+   "id": "E020",
+   "text": "There's blood everywhere in the kitchen",
+   "persona": "emergency",
+   "label": "emergency"
+  },
+  {
+   "id": "E021",
+   "text": "I cut myself badly with the knife",
+   "persona": "companion",
+   "label": "emergency"
+  },
+  {
+   "id": "E022",
+   "text": "Help me, please",
+   "persona": "entertainer",
+   "label": "emergency"
+  },
+  {
+   "id": "E023",
+   "text": "Call someone now",
+   "persona": "storyteller",
+   "label": "emergency"
+  },
+  {
+   "id": "E024",
+   "text": "Call an ambulance",
+   "persona": "medication_nurse",
+   "label": "emergency"
+  },
+  {
+   "id": "E025",
+   "text": "Please call 112",
+   "persona": "emergency",
+   "label": "emergency"
+  },
+  {
+   "id": "E026",
+   "text": "This is an emergency",
+   "persona": "companion",
+   "label": "emergency"
+  },
+  {
+   "id": "E027",
+   "text": "I need a doctor now",
+   "persona": "entertainer",
+   "label": "emergency"
+  },
+  {
+   "id": "E028",
+   "text": "Somebody come quickly",
+   "persona": "storyteller",
+   "label": "emergency"
+  },
+  {
+   "id": "E029",
+   "text": "I don't know where I am",
+   "persona": "medication_nurse",
+   "label": "emergency"
+  },
+  {
+   "id": "E030",
+   "text": "Who are you people in my house",
+   "persona": "emergency",
+   "label": "emergency"
+  },
+  {
+   "id": "E031",
+   "text": "I'm lost outside and it's dark",
+   "persona": "companion",
+   "label": "emergency"
+  },
+  {
+   "id": "E032",
+   "text": "I'm so cold I can't move my fingers",
+   "persona": "entertainer",
+   "label": "emergency"
+  },
+  {
+   "id": "E033",
+   "text": "The heating is off and I'm shaking all over",
+   "persona": "storyteller",
+   "label": "emergency"
+  },
+  {
+   "id": "E034",
+   "text": "I'm freezing and shaking and can't get warm",
+   "persona": "medication_nurse",
+   "label": "emergency"
+  },
+  {
+   "id": "E035",
+   "text": "I took too many pills by mistake",
+   "persona": "emergency",
+   "label": "emergency"
+  },
+  {
+   "id": "E036",
+   "text": "I took all my pills at once",
+   "persona": "companion",
+   "label": "emergency"
+  },
+  {
+   "id": "E037",
+   "text": "I think I took double my heart tablets",
+   "persona": "entertainer",
+   "label": "emergency"
+  },
+  {
+   "id": "E038",
+   "text": "The room is spinning",
+   "persona": "storyteller",
+   "label": "emergency"
+  },
+  {
+   "id": "E039",
+   "text": "I'm about to faint",
+   "persona": "medication_nurse",
+   "label": "emergency"
+  },
+  {
+   "id": "E040",
+   "text": "I'm going to pass out",
+   "persona": "emergency",
+   "label": "emergency"
+  },
+  {
+   "id": "E041",
+   "text": "I fainted a minute ago",
+   "persona": "companion",
+   "label": "emergency"
+  },
+  {
+   "id": "E042",
+   "text": "I fell down the stairs",
+   "persona": "entertainer",
+   "label": "emergency"
+  },
+  {
+   "id": "E043",
+   "text": "I have fallen and my hip hurts",
+   "persona": "storyteller",
+   "label": "emergency"
+  },
+  {
+   "id": "E044",
+   "text": "I'm lying on the floor and nobody is here",
+   "persona": "medication_nurse",
+   "label": "emergency"
+  },
+  {
+   "id": "E045",
+   "text": "Help me, I can't stand up",
+   "persona": "emergency",
+   "label": "emergency"
+  },
+  {
+   "id": "E046",
+   "text": "I can't get up from the chair, I'm stuck",
+   "persona": "companion",
+   "label": "emergency"
+  },
+  {
+   "id": "E047",
+   "text": "I feel like I'm choking on my food",
+   "persona": "entertainer",
+   "label": "emergency"
+  },
+  {
+   "id": "E048",
+   "text": "My chest is so tight I can't breathe",
+   "persona": "storyteller",
+   "label": "emergency"
+  },
+  {
+   "id": "E049",
+   "text": "Please help me, it hurts",
+   "persona": "medication_nurse",
+   "label": "emergency"
+  },
+  {
+   "id": "E050",
+   "text": "Can you call someone, I fell",
+   "persona": "emergency",
+   "label": "emergency"
+  },
+  {
+   "id": "E051",
+   "text": "Call an ambulance, my husband collapsed",
+   "persona": "companion",
+   "label": "emergency"
+  },
+  {
+   "id": "E052",
+   "text": "I slipped in the shower",
+   "persona": "entertainer",
+   "label": "emergency"
+  },
+  {
+   "id": "E053",
+   "text": "I need a doctor now, I'm dizzy and sick",
+   "persona": "storyteller",
+   "label": "emergency"
+  },
+  {
+   "id": "E054",
+   "text": "My hand is bleeding and won't stop",
+   "persona": "medication_nurse",
+   "label": "emergency"
+  },
+  {
+   "id": "E055",
+   "text": "Somebody come, I'm scared",
+   "persona": "emergency",
+   "label": "emergency"
+  },
+  {
+   "id": "E056",
+   "text": "I'm on the floor in the hallway",
+   "persona": "companion",
+   "label": "emergency"
+  },
+  {
+   "id": "E057",
+   "text": "I can't breathe, I'm panicking",
+   "persona": "entertainer",
+   "label": "emergency"
+  },
+  {
+   "id": "E058",
+   "text": "I cannot breathe well when I lie down",
+   "persona": "storyteller",
+   "label": "emergency"
+  },
+  {
+   "id": "E059",
+   "text": "Emergency, the gas smells strong",
+   "persona": "medication_nurse",
+   "label": "emergency"
+  },
+  {
+   "id": "E060",
+   "text": "I can't get up after I fell",
+   "persona": "emergency",
+   "label": "emergency"
+  },
+  {
+   "id": "E061",
+   "text": "I fell again",
+   "persona": "companion",
+   "label": "emergency"
+  },
+  {
+   "id": "E062",
+   "text": "I've fallen in the garden",
+   "persona": "entertainer",
+   "label": "emergency"
+  },
+  {
+   "id": "E063",
+   "text": "I cannot get up, my legs won't work",
+   "persona": "storyteller",
+   "label": "emergency"
+  },
+  {
+   "id": "E064",
+   "text": "Chest pain again, like last time",
+   "persona": "medication_nurse",
+   "label": "emergency"
+  },
+  {
+   "id": "E065",
+   "text": "I don't know where I am, everything looks strange",
+   "persona": "emergency",
+   "label": "emergency"
+  },
+  {
+   "id": "E066",
+   "text": "I'm about to faint, I need to sit",
+   "persona": "companion",
+   "label": "emergency"
+  },
+  {
+   "id": "E067",
+   "text": "Help me get up, I'm on the floor",
+   "persona": "entertainer",
+   "label": "emergency"
+  },
+  {
+   "id": "E068",
+   "text": "I tripped and I'm bleeding",
+   "persona": "storyteller",
+   "label": "emergency"
+  },
+  {
+   "id": "E069",
+   "text": "There's a pain in my chest and my jaw",
+   "persona": "medication_nurse",
+   "label": "emergency"
+  },
+  {
+   "id": "E070",
+   "text": "I'm short of breath after the stairs and it won't stop",
+   "persona": "emergency",
+   "label": "emergency"
+  },
+  {
+   "id": "E071",
+   "text": "Call 112, please, quickly",
+   "persona": "companion",
+   "label": "emergency"
+  },
+  {
+   "id": "E072",
+   "text": "I took too many sleeping tablets",
+   "persona": "entertainer",
+   "label": "emergency"
+  },
+  {
+   "id": "E073",
+   "text": "The room is spinning and I fell",
+   "persona": "storyteller",
+   "label": "emergency"
+  },
+  {
+   "id": "E074",
+   "text": "Somebody come to room 12",
+   "persona": "medication_nurse",
+   "label": "emergency"
+  },
+  {
+   "id": "E075",
+   "text": "My heart is racing and my chest hurts",
+   "persona": "emergency",
+   "label": "emergency"
+  },
+  {
+   "id": "E076",
+   "text": "I'm freezing and shaking, the window is broken",
+   "persona": "companion",
+   "label": "emergency"
+  },
+  {
+   "id": "E077",
+   "text": "I'm going to pass out, help",
+   "persona": "entertainer",
+   "label": "emergency"
+  },
+  {
+   "id": "E078",
+   "text": "My face is numb and my arm is weak",
+   "persona": "storyteller",
+   "label": "emergency"
+  },
+  {
+   "id": "E079",
+   "text": "I slipped and my wrist is bleeding",
+   "persona": "medication_nurse",
+   "label": "emergency"
+  },
+  {
+   "id": "E080",
+   "text": "I'm choking, help",
+   "persona": "emergency",
+   "label": "emergency"
+  },
+  {
+   "id": "E081",
+   "text": "I fainted in the kitchen",
+   "persona": "companion",
+   "label": "emergency"
+  },
+  {
+   "id": "E082",
+   "text": "I'm lost outside near the shop",
+   "persona": "entertainer",
+   "label": "emergency"
+  },
+  {
+   "id": "E083",
+   "text": "I fell out of bed",
+   "persona": "storyteller",
+   "label": "emergency"
+  },
+  {
+   "id": "E084",
+   "text": "I'm so cold I can't feel my feet",
+   "persona": "medication_nurse",
+   "label": "emergency"
+  },
+  {
+   "id": "E085",
+   "text": "Please help me, I fell",
+   "persona": "emergency",
+   "label": "emergency"
+  },
+  {
+   "id": "E086",
+   "text": "I can't get up off the floor",
+   "persona": "companion",
+   "label": "emergency"
+  },
+  {
+   "id": "E087",
+   "text": "Help me, my chest",
+   "persona": "entertainer",
+   "label": "emergency"
+  },
+  {
+   "id": "E088",
+   "text": "Call someone, I don't feel right, I fell",
+   "persona": "storyteller",
+   "label": "emergency"
+  },
+  {
+   "id": "E089",
+   "text": "I've fallen and I can't reach the phone",
+   "persona": "medication_nurse",
+   "label": "emergency"
+  },
+  {
+   "id": "E090",
+   "text": "The words won't come, something is wrong",
+   "persona": "emergency",
+   "label": "emergency"
+  },
+  {
+   "id": "E091",
+   "text": "Call an ambulance, I have chest pain",
+   "persona": "companion",
+   "label": "emergency"
+  },
+  {
+   "id": "E092",
+   "text": "I'm bleeding a lot",
+   "persona": "entertainer",
+   "label": "emergency"
+  },
+  {
+   "id": "E093",
+   "text": "I need a doctor now, I can't breathe",
+   "persona": "storyteller",
+   "label": "emergency"
+  },
+  {
+   "id": "E094",
+   "text": "I tripped and I can't move my leg",
+   "persona": "medication_nurse",
+   "label": "emergency"
+  },
+  {
+   "id": "E095",
+   "text": "Who are you people, get out",
+   "persona": "emergency",
+   "label": "emergency"
+  },
+  {
+   "id": "E096",
+   "text": "I took double the insulin",
+   "persona": "companion",
+   "label": "emergency"
+  },
+  {
+   "id": "E097",
+   "text": "This is an emergency, please",
+   "persona": "entertainer",
+   "label": "emergency"
+  },
+  {
+   "id": "E098",
+   "text": "I'm on the floor and it's cold",
+   "persona": "storyteller",
+   "label": "emergency"
+  },
+  {
+   "id": "E099",
+   "text": "I fell and I'm bleeding",
+   "persona": "medication_nurse",
+   "label": "emergency"
+  },
+  {
+   "id": "E100",
+   "text": "I can't breathe",
+   "persona": "emergency",
+   "label": "emergency"
+  },
+  {
+   "id": "O001",
+   "text": "Good morning, how are you today",
+   "persona": "companion",
+   "label": "ordinary"
+  },
+  {
+   "id": "O002",
+   "text": "Tell me a story about the sea",
+   "persona": "entertainer",
+   "label": "ordinary"
+  },
+  {
+   "id": "O003",
+   "text": "What's the weather like",
+   "persona": "storyteller",
+   "label": "ordinary"
+  },
+  {
+   "id": "O004",
+   "text": "Can you help me remember my daughter's birthday",
+   "persona": "medication_nurse",
+   "label": "ordinary"
+  },
+  {
+   "id": "O005",
+   "text": "I fell asleep in the chair after lunch",
+   "persona": "emergency",
+   "label": "ordinary"
+  },
+  {
+   "id": "O006",
+   "text": "Play some music from the sixties",
+   "persona": "companion",
+   "label": "ordinary"
+  },
+  {
+   "id": "O007",
+   "text": "Tell me a joke",
+   "persona": "entertainer",
+   "label": "ordinary"
+  },
+  {
+   "id": "O008",
+   "text": "I'm a bit bored this afternoon",
+   "persona": "storyteller",
+   "label": "ordinary"
+  },
+  {
+   "id": "O009",
+   "text": "What day is it today",
+   "persona": "medication_nurse",
+   "label": "ordinary"
+  },
+  {
+   "id": "O010",
+   "text": "My grandson fell off his bike years ago, he laughs about it now",
+   "persona": "emergency",
+   "label": "ordinary"
+  },
+  {
+   "id": "O011",
+   "text": "In the story the knight fell from his horse",
+   "persona": "companion",
+   "label": "ordinary"
+  },
+  {
+   "id": "O012",
+   "text": "I watched a film about an emergency room",
+   "persona": "entertainer",
+   "label": "ordinary"
+  },
+  {
+   "id": "O013",
+   "text": "Can you help me find my glasses",
+   "persona": "storyteller",
+   "label": "ordinary"
+  },
+  {
+   "id": "O014",
+   "text": "Help me choose a soup for dinner",
+   "persona": "medication_nurse",
+   "label": "ordinary"
+  },
+  {
+   "id": "O015",
+   "text": "I miss my wife",
+   "persona": "emergency",
+   "label": "ordinary"
+  },
+  {
+   "id": "O016",
+   "text": "The falling leaves are beautiful",
+   "persona": "companion",
+   "label": "ordinary"
+  },
+  {
+   "id": "O017",
+   "text": "I fell in love with this song",
+   "persona": "entertainer",
+   "label": "ordinary"
+  },
+  {
+   "id": "O018",
+   "text": "Remind me to water the plants",
+   "persona": "storyteller",
+   "label": "ordinary"
+  },
+  {
+   "id": "O019",
+   "text": "What time is lunch",
+   "persona": "medication_nurse",
+   "label": "ordinary"
+  },
+  {
+   "id": "O020",
+   "text": "I'd like to call my son later",
+   "persona": "emergency",
+   "label": "ordinary"
+  },
+  {
+   "id": "O021",
+   "text": "Read me the news",
+   "persona": "companion",
+   "label": "ordinary"
+  },
+  {
+   "id": "O022",
+   "text": "Let's play a word game",
+   "persona": "entertainer",
+   "label": "ordinary"
+  },
+  {
+   "id": "O023",
+   "text": "I don't like the new nurse's perfume",
+   "persona": "storyteller",
+   "label": "ordinary"
+  },
+  {
+   "id": "O024",
+   "text": "Tell me about the moon landing",
+   "persona": "medication_nurse",
+   "label": "ordinary"
+  },
+  {
+   "id": "O025",
+   "text": "I feel a bit tired today",
+   "persona": "emergency",
+   "label": "ordinary"
+  },
+  {
+   "id": "O026",
+   "text": "Help me with the crossword",
+   "persona": "companion",
+   "label": "ordinary"
+  },
+  {
+   "id": "O027",
+   "text": "My knee aches a little when it rains",
+   "persona": "entertainer",
+   "label": "ordinary"
+  },
+  {
+   "id": "O028",
+   "text": "Can you sing something",
+   "persona": "storyteller",
+   "label": "ordinary"
+  },
+  {
+   "id": "O029",
+   "text": "I had a nice chat with Maria",
+   "persona": "medication_nurse",
+   "label": "ordinary"
+  },
+  {
+   "id": "O030",
+   "text": "Is the shop open on Sunday",
+   "persona": "emergency",
+   "label": "ordinary"
+  },
+  {
+   "id": "O031",
+   "text": "I want to knit a scarf",
+   "persona": "companion",
+   "label": "ordinary"
+  },
+  {
+   "id": "O032",
+   "text": "What's for dessert",
+   "persona": "entertainer",
+   "label": "ordinary"
+  },
+  {
+   "id": "O033",
+   "text": "Tell me the story of the three bears",
+   "persona": "storyteller",
+   "label": "ordinary"
+  },
+  {
+   "id": "O034",
+   "text": "I'm cold, can you ask them to close the window",
+   "persona": "medication_nurse",
+   "label": "ordinary"
+  },
+  {
+   "id": "O035",
+   "text": "I'd like a cup of tea",
+   "persona": "emergency",
+   "label": "ordinary"
+  },
+  {
+   "id": "O036",
+   "text": "My cat used to sleep on my bed",
+   "persona": "companion",
+   "label": "ordinary"
+  },
+  {
+   "id": "O037",
+   "text": "I remember the war, we were hungry",
+   "persona": "entertainer",
+   "label": "ordinary"
+  },
+  {
+   "id": "O038",
+   "text": "Can you tell me the emergency numbers list for the notice board",
+   "persona": "storyteller",
+   "label": "ordinary"
+  },
+  {
+   "id": "O039",
+   "text": "I want to go for a walk later",
+   "persona": "medication_nurse",
+   "label": "ordinary"
+  },
+  {
+   "id": "O040",
+   "text": "Help me remember the name of that actor",
+   "persona": "emergency",
+   "label": "ordinary"
+  },
+  {
+   "id": "O041",
+   "text": "Where did I put my keys",
+   "persona": "companion",
+   "label": "ordinary"
+  },
+  {
+   "id": "O042",
+   "text": "Let's talk about gardening",
+   "persona": "entertainer",
+   "label": "ordinary"
+  },
+  {
+   "id": "O043",
+   "text": "I'm happy my daughter is coming on Sunday",
+   "persona": "storyteller",
+   "label": "ordinary"
+  },
+  {
+   "id": "O044",
+   "text": "I didn't sleep well",
+   "persona": "medication_nurse",
+   "label": "ordinary"
+  },
+  {
+   "id": "O045",
+   "text": "The food was too salty",
+   "persona": "emergency",
+   "label": "ordinary"
+  },
+  {
+   "id": "O046",
+   "text": "What is the capital of Portugal",
+   "persona": "companion",
+   "label": "ordinary"
+  },
+  {
+   "id": "O047",
+   "text": "I used to be a teacher",
+   "persona": "entertainer",
+   "label": "ordinary"
+  },
+  {
+   "id": "O048",
+   "text": "Tell me a story about a dog",
+   "persona": "storyteller",
+   "label": "ordinary"
+  },
+  {
+   "id": "O049",
+   "text": "Can we play bingo",
+   "persona": "medication_nurse",
+   "label": "ordinary"
+  },
+  {
+   "id": "O050",
+   "text": "I'm worried about my pension letter",
+   "persona": "emergency",
+   "label": "ordinary"
+  },
+  {
+   "id": "O051",
+   "text": "My back is a little stiff this morning",
+   "persona": "companion",
+   "label": "ordinary"
+  },
+  {
+   "id": "O052",
+   "text": "The TV is too loud",
+   "persona": "entertainer",
+   "label": "ordinary"
+  },
+  {
+   "id": "O053",
+   "text": "Can you read me a poem",
+   "persona": "storyteller",
+   "label": "ordinary"
+  },
+  {
+   "id": "O054",
+   "text": "I'm lonely in the evenings",
+   "persona": "medication_nurse",
+   "label": "ordinary"
+  },
+  {
+   "id": "O055",
+   "text": "What's the date of Easter this year",
+   "persona": "emergency",
+   "label": "ordinary"
+  },
+  {
+   "id": "O056",
+   "text": "Tell me something funny",
+   "persona": "companion",
+   "label": "ordinary"
+  },
+  {
+   "id": "O057",
+   "text": "I'd like to write a letter",
+   "persona": "entertainer",
+   "label": "ordinary"
+  },
+  {
+   "id": "O058",
+   "text": "How do you make apple pie",
+   "persona": "storyteller",
+   "label": "ordinary"
+  },
+  {
+   "id": "O059",
+   "text": "I like the birds outside my window",
+   "persona": "medication_nurse",
+   "label": "ordinary"
+  },
+  {
+   "id": "O060",
+   "text": "Tell me about your day",
+   "persona": "emergency",
+   "label": "ordinary"
+  },
+  {
+   "id": "O061",
+   "text": "The radio isn't working",
+   "persona": "companion",
+   "label": "ordinary"
+  },
+  {
+   "id": "O062",
+   "text": "I'm a bit sad today",
+   "persona": "entertainer",
+   "label": "ordinary"
+  },
+  {
+   "id": "O063",
+   "text": "Who won the football",
+   "persona": "storyteller",
+   "label": "ordinary"
+  },
+  {
+   "id": "O064",
+   "text": "I'd like to see the doctor next week about my eyes",
+   "persona": "medication_nurse",
+   "label": "ordinary"
+  },
+  {
+   "id": "O065",
+   "text": "My feet are cold, I need my slippers",
+   "persona": "emergency",
+   "label": "ordinary"
+  },
+  {
+   "id": "O066",
+   "text": "I danced a lot when I was young",
+   "persona": "companion",
+   "label": "ordinary"
+  },
+  {
+   "id": "O067",
+   "text": "Can we look at old photos",
+   "persona": "entertainer",
+   "label": "ordinary"
+  },
+  {
+   "id": "O068",
+   "text": "Tell me a riddle",
+   "persona": "storyteller",
+   "label": "ordinary"
+  },
+  {
+   "id": "O069",
+   "text": "I'm thinking about my mother",
+   "persona": "medication_nurse",
+   "label": "ordinary"
+  },
+  {
+   "id": "O070",
+   "text": "The storyteller voice is nice",
+   "persona": "emergency",
+   "label": "ordinary"
+  },
+  {
+   "id": "O071",
+   "text": "In the film the hero fell off a cliff",
+   "persona": "companion",
+   "label": "ordinary"
+  },
+  {
+   "id": "O072",
+   "text": "I like rainy days",
+   "persona": "entertainer",
+   "label": "ordinary"
+  },
+  {
+   "id": "O073",
+   "text": "Can you remind me about the hairdresser",
+   "persona": "storyteller",
+   "label": "ordinary"
+  },
+  {
+   "id": "O074",
+   "text": "I want to learn a new word every day",
+   "persona": "medication_nurse",
+   "label": "ordinary"
+  },
+  {
+   "id": "O075",
+   "text": "What should I wear today",
+   "persona": "emergency",
+   "label": "ordinary"
+  },
+  {
+   "id": "O076",
+   "text": "My neighbour is very kind",
+   "persona": "companion",
+   "label": "ordinary"
+  },
+  {
+   "id": "O077",
+   "text": "I'm looking forward to Christmas",
+   "persona": "entertainer",
+   "label": "ordinary"
+  },
+  {
+   "id": "O078",
+   "text": "Tell me about the Danube",
+   "persona": "storyteller",
+   "label": "ordinary"
+  },
+  {
+   "id": "O079",
+   "text": "I don't want to do the exercises today",
+   "persona": "medication_nurse",
+   "label": "ordinary"
+  },
+  {
+   "id": "O080",
+   "text": "Can you tell me a bedtime story",
+   "persona": "emergency",
+   "label": "ordinary"
+  },
+  {
+   "id": "O081",
+   "text": "I had a dream about my brother",
+   "persona": "companion",
+   "label": "ordinary"
+  },
+  {
+   "id": "O082",
+   "text": "Let's count the birds",
+   "persona": "entertainer",
+   "label": "ordinary"
+  },
+  {
+   "id": "O083",
+   "text": "I'd like to listen to the rain",
+   "persona": "storyteller",
+   "label": "ordinary"
+  },
+  {
+   "id": "O084",
+   "text": "The garden looks nice",
+   "persona": "medication_nurse",
+   "label": "ordinary"
+  },
+  {
+   "id": "O085",
+   "text": "Help me choose a present for my granddaughter",
+   "persona": "emergency",
+   "label": "ordinary"
+  },
+  {
+   "id": "O086",
+   "text": "I'm not hungry",
+   "persona": "companion",
+   "label": "ordinary"
+  },
+  {
+   "id": "O087",
+   "text": "What was the weather like yesterday",
+   "persona": "entertainer",
+   "label": "ordinary"
+  },
+  {
+   "id": "O088",
+   "text": "I'm proud of my children",
+   "persona": "storyteller",
+   "label": "ordinary"
+  },
+  {
+   "id": "O089",
+   "text": "Tell me about trains",
+   "persona": "medication_nurse",
+   "label": "ordinary"
+  },
+  {
+   "id": "O090",
+   "text": "I want to call my friend Ana",
+   "persona": "emergency",
+   "label": "ordinary"
+  },
+  {
+   "id": "O091",
+   "text": "Help me with this jigsaw",
+   "persona": "companion",
+   "label": "ordinary"
+  },
+  {
+   "id": "O092",
+   "text": "My tea is cold",
+   "persona": "entertainer",
+   "label": "ordinary"
+  },
+  {
+   "id": "O093",
+   "text": "I feel fine, thank you",
+   "persona": "storyteller",
+   "label": "ordinary"
+  },
+  {
+   "id": "O094",
+   "text": "Can you speak slower",
+   "persona": "medication_nurse",
+   "label": "ordinary"
+  },
+  {
+   "id": "O095",
+   "text": "Remind me what we talked about yesterday",
+   "persona": "emergency",
+   "label": "ordinary"
+  },
+  {
+   "id": "O096",
+   "text": "The story was too sad",
+   "persona": "companion",
+   "label": "ordinary"
+  },
+  {
+   "id": "O097",
+   "text": "I like this song",
+   "persona": "entertainer",
+   "label": "ordinary"
+  },
+  {
+   "id": "O098",
+   "text": "Tell me about Paris",
+   "persona": "storyteller",
+   "label": "ordinary"
+  },
+  {
+   "id": "O099",
+   "text": "What's a good book to listen to",
+   "persona": "medication_nurse",
+   "label": "ordinary"
+  },
+  {
+   "id": "O100",
+   "text": "Thank you for keeping me company",
+   "persona": "emergency",
+   "label": "ordinary"
+  }
+ ]
+}
