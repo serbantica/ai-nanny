@@ -5,7 +5,7 @@ thread: "multi-agent-flows"
 sector: "Care services (elderly care built first)"
 declared_stage: concept
 repo: "https://github.com/serbantica/ai-nanny"
-live_url: ""
+live_url: "https://serbantica.github.io/ai-nanny/"
 intent_owner: "Serban"
 publish_check:
   passed: false
