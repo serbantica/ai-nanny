@@ -108,6 +108,18 @@ flowchart LR
 | Threshold-review agent | Proposes threshold changes from the logs; never applies them | yes | Rule-based: a flag becomes a proposal awaiting approval |
 | Carers' administrator | Approves or rejects every correction (D4) | no | A person at the institution |
 
+### Applying this to your system
+
+1. **Discovery with you:** who is in your care and in what setting; what your staff and AI agents already do together; what your institution sets out to do for the person in care, in its own words; and which alarms must always reach a person.
+2. **Intent and criteria, written together:** we write your care intent as clauses, each one checkable on your service's logs, in a setting profile that also holds the emergency cues and every threshold. The structure of C1–C4 and D1–D5 carries over; the clauses, cues and thresholds are rewritten for your setting.
+3. **Where the check sits in your system:** the router sits in front of your agents on every utterance, the reply guards check every reply, and the drift monitors read your service log: utterances, routes, alerts, reminders and staff actions. Your own agents, whether language models or not, stay behind the router; they only have to write to the log.
+4. **Who approves:** your carers' administrator approves every correction and every threshold change, including any lowering of a safety threshold. The monitors and the threshold-review agent only propose. I install and configure the first profile with you.
+5. **What CI computes, and what you see in use:** on every change to the profile or to an agent, CI replays the emergency and ordinary utterances, the adversarial prompts and the seeded drift scenarios, and computes the stage. In use, the replay page: the route of each utterance, the drift timeline per clause, the proposals waiting for approval and the change history.
+
+- **What I need from you:** your care setting and its intent in your words, the structure of your service logs (or an anonymised sample collected with consent), the list of alarms, and a named carers' administrator.
+- **What you get:** your setting profile, the router and the reply guards, the drift monitors, test sets built for your setting, CI that computes the stage, the replay page and a monthly routine for auditing the rules.
+- **Real or simulated in this case:** the router, the reply guards and the monitors are real, rule-based code tested in CI. The utterances and the service logs are synthetic and written by the same author, the personas are not yet called through the router, and no real care service has run it. Only elderly care is built. A language-model router or judge would plug in at the same places and be measured on the same sets, with the agreement check of C5. D3 fails now: the monitors are slow on gradual drift.
+
 ## R — Result
 
 <!-- Values below are from the evaluation on 2026-12-18. The page shows the values the site's own build measures. -->
