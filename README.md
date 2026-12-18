@@ -8,8 +8,8 @@ repo: "https://github.com/serbantica/ai-nanny"
 live_url: "https://serbantica.github.io/ai-nanny/"
 intent_owner: "Serban"
 publish_check:
-  passed: false
-  date: ""
+  passed: true
+  date: "2026/12/18"
 ---
 
 # Never alone, and the alarms that matter
