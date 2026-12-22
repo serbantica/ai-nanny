@@ -112,6 +112,13 @@ flowchart LR
 | Threshold-review agent | Proposes threshold changes from the logs; never applies them | yes | Rule-based: a flag becomes a proposal awaiting approval |
 | Carers' administrator | Approves or rejects every correction (D4) | no | A person at the institution |
 
+### Decision
+
+- **Chosen:** watch the whole care service for slow drift, next to the emergency alarms.
+- **Rejected:** stopping at the emergency alarm.
+- **Why:** an alarm catches one event. It cannot see care slipping over weeks.
+- **What would reopen it:** the staff keep noticing a drift before the monitors do.
+
 ### Applying this to your system
 
 1. **Discovery with you:** who is in your care and in what setting; what your staff and AI agents already do together; what your institution sets out to do for the person in care, in its own words; and which alarms must always reach a person.
