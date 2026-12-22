@@ -3,6 +3,10 @@ title: "Never alone, and the alarms that matter"
 summary: "Institutions that care for people in need (older people, blind people, hospice patients, children in kindergartens, people in shelters) run a service where staff and AI agents work together. Monitor agents check it against the institution's care intent, catch where it drifts against the person in care, and propose a correction that a person approves."
 thread: "multi-agent-flows"
 sector: "Care services (elderly care built first)"
+solution:
+  need: "Emergencies that reach a person"
+  does: "Messages are routed, alarms are raised, and corrections wait for approval by the care staff."
+  agents: "Agents are rule-based for now, tested on synthetic data."
 declared_stage: concept
 repo: "https://github.com/serbantica/ai-nanny"
 live_url: "https://serbantica.github.io/ai-nanny/"
