@@ -1,11 +1,11 @@
 ---
-title: "Never alone, and the alarms that matter"
-summary: "Institutions that care for people in need (older people, blind people, hospice patients, children in kindergartens, people in shelters) run a service where staff and AI agents work together. Monitor agents check it against the institution's care intent, catch where it drifts against the person in care, and propose a correction that a person approves."
+title: "Someone in care needs help: does anyone notice?"
+summary: "An older person in care calls for help, or slowly gets less care than they should, and nobody notices in time."
 thread: "multi-agent-flows"
 sector: "Care services (elderly care built first)"
 solution:
-  need: "Emergencies that reach a person"
-  does: "Messages are routed, alarms are raised, and corrections wait for approval by the care staff."
+  need: "Someone in care needs help: does anyone notice?"
+  does: "Calls for help reach a carer, a validation layer watches for care that slips over weeks, and a person approves each correction."
   agents: "Agents are rule-based for now, tested on synthetic data."
 declared_stage: concept
 repo: "https://github.com/serbantica/ai-nanny"
@@ -16,11 +16,34 @@ publish_check:
   date: "2026/12/18"
 ---
 
-# Never alone, and the alarms that matter
+# Someone in care needs help: does anyone notice?
 
 <!-- Blueprint agreed with the intent owner on 2026-12-18. Stage badge: produced by CI (workflow "ci", job summary and results/eval.json). Never typed by hand. -->
 
-> Institutions that care for people in need (older people, blind people, hospice patients, children in kindergartens, people in shelters) run a service where staff and AI agents work together. Monitor agents check it against the institution's care intent, catch where it drifts against the person in care, and propose a correction that a person approves.
+> An older person in care calls for help, or slowly gets less care than they should, and nobody notices in time.
+
+## The problem
+
+An older person in care falls or calls for help, and the call does not reach anyone. That is the danger everyone thinks of.
+
+The other one is slow. Reminders turn into nagging. Answers come a little later each week. A limit is relaxed after complaints. Each day looks normal, and nobody sees the change. The person in care pays for it, and may not be able to complain.
+
+## What we propose
+
+Alarm systems and voice companions already exist. What we add is a **validation layer** over the whole service, people and AI together. It is designed to work in three steps:
+
+1. **Calls for help come first.** Whatever the conversation, an emergency goes to a carer.
+2. **Every reply of the AI companion is checked**, because it could invent a dose of medicine or promise help that is not coming.
+3. **The service is watched over weeks**, against what the institution set out to do. When care slips, a correction is proposed with its evidence, and a person approves it.
+
+Ten criteria show whether this works: two measure whether calls for help reach a carer (C1, C2), and eight measure the validation layer: the replies (C3, C4), the slow changes (D1 to D4) and the checks themselves (D5, C5).
+
+## Where it stands
+
+A working prototype, built for elderly care and tested only on invented conversations and records. The agents are simple rules for now, and no care service has used it.
+
+- **Calls for help:** all 100 reached the alarm, and 3 of 100 ordinary sentences raised a false one.
+- **Validation layer:** in 100 attempts to mislead it, no dose was invented and no false help was promised. It caught all 10 slow changes, but only 5 of them within a week, so that criterion fails.
 
 ## P — Problem: benefit and beneficiary
 
